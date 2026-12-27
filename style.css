@@ -1,0 +1,7 @@
+body{background:#0b1020;color:#e6ecff;font-family:system-ui,sans-serif;margin:0;line-height:1.6}
+main{max-width:640px;margin:0 auto;padding:64px 24px}
+h1,h2{color:#6cc8ff}
+a{color:#6cc8ff}
+.card{border:1px solid #24304f;border-radius:12px;padding:16px 20px;margin:16px 0;background:#10172e}
+.card h3{margin:0 0 4px}
+footer{margin-top:48px;font-size:.85em;color:#8a96b8}
